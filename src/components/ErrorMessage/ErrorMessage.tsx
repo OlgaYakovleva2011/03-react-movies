@@ -1,5 +1,7 @@
-import "./ErrorMessage.module.css";
+import styles from "./ErrorMessage.module.css";
 
-export default function ErrorMessage() {
-  return <p>There was an error, please try again...</p>;
+export function ErrorMessage() {
+  return (
+    <p className={styles.text}>There was an error, please try again...</p>
+  );
 }
